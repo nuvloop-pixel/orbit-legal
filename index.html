@@ -1,0 +1,431 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Orbit Social Studio - Social media management and content scheduling for creators.">
+<title>Orbit Social Studio</title>
+
+<style>
+* {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: #080c1c;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    line-height: 1.7;
+}
+
+header {
+    background: #13192d;
+    padding: 24px;
+    text-align: center;
+    border-bottom: 1px solid #303b5c;
+}
+
+nav a {
+    color: #a9c5ff;
+    margin: 10px;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.hero {
+    padding: 65px 24px;
+    text-align: center;
+    background: radial-gradient(
+        ellipse at top,
+        #22265c,
+        #080c1c 75%
+    );
+}
+
+.logo {
+    width: 230px;
+    max-width: 80%;
+    border-radius: 22px;
+}
+
+h1 {
+    font-size: clamp(32px, 6vw, 55px);
+    margin: 20px 0;
+}
+
+h2 {
+    color: #9ec5ff;
+}
+
+.hero p {
+    max-width: 750px;
+    margin: 20px auto;
+    color: #c5cde0;
+    font-size: 19px;
+}
+
+.button {
+    display: inline-block;
+    padding: 14px 28px;
+    background: #514de0;
+    color: white;
+    border-radius: 9px;
+    text-decoration: none;
+    margin: 10px;
+}
+
+section {
+    max-width: 1100px;
+    margin: auto;
+    padding: 40px 24px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #151c30;
+    border: 1px solid #303b5c;
+    border-radius: 14px;
+    padding: 24px;
+}
+
+.card h3 {
+    color: #a9c5ff;
+}
+
+.platform {
+    display: inline-block;
+    background: #202943;
+    border-radius: 8px;
+    padding: 10px 20px;
+    margin: 5px;
+}
+
+a {
+    color: #9ec5ff;
+}
+
+.notice {
+    border-left: 3px solid #a9c5ff;
+    background: #151c30;
+    padding: 20px;
+    margin: 20px 0;
+}
+
+footer {
+    background: #13192d;
+    text-align: center;
+    padding: 35px 20px;
+    border-top: 1px solid #303b5c;
+}
+
+footer a {
+    margin: 10px;
+    display: inline-block;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <strong>ORBIT SOCIAL STUDIO</strong>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#features">Features</a>
+        <a href="#guide">User Guide</a>
+        <a href="#tiktok">TikTok Integration</a>
+        <a href="#support">Support</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+    </nav>
+</header>
+
+<main>
+
+<div class="hero">
+
+    <img src="orbit-logo.png"
+         class="logo"
+         alt="Orbit Social Studio logo"
+         onerror="this.hidden=true">
+
+    <h1>Create. Schedule. Publish.</h1>
+
+    <p>
+        Orbit Social Studio is a Windows desktop
+        application designed to help content creators
+        organize media, manage authorized social media
+        accounts and schedule their original content.
+    </p>
+
+    <a class="button" href="#features">
+        Explore Features
+    </a>
+
+    <a class="button" href="#guide">
+        User Guide
+    </a>
+
+</div>
+
+<section id="about">
+
+    <h2>About Orbit Social Studio</h2>
+
+    <p>
+        Orbit provides a centralized creative workspace
+        for managing videos, social media accounts,
+        publishing calendars and content workflows.
+        Creators can organize their media and review
+        publications before authorizing their delivery
+        to connected platforms.
+    </p>
+
+</section>
+
+<section id="features">
+
+    <h2>Platform Features</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <h3>Publishing Calendar</h3>
+            <p>
+                Organize content and schedule
+                publications by date and time.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Multiple Accounts</h3>
+            <p>
+                Connect authorized social media
+                accounts and organize them by brand.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Media Library</h3>
+            <p>
+                Import, organize and preview
+                local media files.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Bulk Scheduling</h3>
+            <p>
+                Prepare content schedules through
+                CSV import and review each publication.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Publishing Status</h3>
+            <p>
+                Monitor scheduled publications,
+                delivery status and reported errors.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Account Authorization</h3>
+            <p>
+                Connect accounts through supported
+                authorization flows and manage access.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<section>
+
+    <h2>Social Media Integrations</h2>
+
+    <span class="platform">TikTok</span>
+    <span class="platform">YouTube</span>
+    <span class="platform">Instagram</span>
+    <span class="platform">Facebook</span>
+
+    <p>
+        Feature availability depends on each
+        platform's permissions, policies and
+        integration approval status.
+    </p>
+
+</section>
+
+<section id="guide">
+
+    <h2>User Guide</h2>
+
+    <div class="card">
+
+        <h3>Getting Started</h3>
+
+        <ol>
+            <li>Open Orbit Social Studio on Windows.</li>
+            <li>Create or select your brand workspace.</li>
+            <li>Open the Social Accounts section.</li>
+            <li>Connect and authorize your account.</li>
+            <li>Import original content into the media library.</li>
+            <li>Create a publication and select its destination.</li>
+            <li>Review content and platform-specific settings.</li>
+            <li>Authorize and schedule the publication.</li>
+            <li>Monitor its status in the publishing calendar.</li>
+        </ol>
+
+        <h3>Local Scheduling</h3>
+
+        <p>
+            When using the local desktop edition,
+            keep Orbit running and maintain an
+            active internet connection during
+            scheduled publishing times.
+        </p>
+
+    </div>
+
+</section>
+
+<section id="tiktok">
+
+    <h2>TikTok Integration</h2>
+
+    <div class="card">
+
+        <h3>Login Kit</h3>
+
+        <p>
+            Creators authorize their own TikTok accounts
+            through TikTok's OAuth authorization process.
+            Basic profile information identifies the
+            connected account.
+        </p>
+
+        <h3>Direct Post</h3>
+
+        <p>
+            The Direct Post integration is designed to
+            allow creators to review and authorize
+            videos for direct publication to their
+            TikTok profiles.
+        </p>
+
+        <p>
+            Creators review captions, available privacy
+            options, interaction settings, commercial
+            content disclosures and publication consent.
+        </p>
+
+        <div class="notice">
+            TikTok Direct Post is currently undergoing
+            Sandbox validation. Public publishing
+            availability is subject to TikTok approval
+            and applicable audit requirements.
+        </div>
+
+        <h3>Optional Draft Upload</h3>
+
+        <p>
+            Draft upload is a separate operation that
+            requires explicit user authorization.
+            It allows further editing and manual
+            publication through TikTok.
+        </p>
+
+        <h3>Disconnecting Your Account</h3>
+
+        <p>
+            Users can disconnect their TikTok account
+            through Orbit's Social Accounts section
+            or manage authorized applications in
+            their TikTok account settings.
+        </p>
+
+    </div>
+
+</section>
+
+<section id="support">
+
+    <h2>Support</h2>
+
+    <div class="card">
+
+        <p>
+            For technical assistance, documentation
+            feedback or integration issues, visit
+            the Orbit project support page.
+        </p>
+
+        <a href="https://github.com/nuvloop-pixel/orbit-legal/issues">
+            Project Support
+        </a>
+
+        <p>
+            Never include passwords, access tokens,
+            client secrets or other confidential
+            information in public support requests.
+        </p>
+
+    </div>
+
+</section>
+
+<section>
+
+    <h2>Legal Information</h2>
+
+    <p>
+        Review our Privacy Policy and Terms of Service
+        before connecting your social media accounts.
+    </p>
+
+    <a class="button" href="privacy.html">
+        Privacy Policy
+    </a>
+
+    <a class="button" href="terms.html">
+        Terms of Service
+    </a>
+
+</section>
+
+</main>
+
+<footer>
+
+    <strong>Orbit Social Studio</strong>
+
+    <p>Content Management and Publishing Studio</p>
+
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="terms.html">Terms of Service</a>
+    <a href="#support">Support</a>
+
+    <p>
+        Orbit Social Studio is an independent application
+        and is not affiliated with or endorsed by
+        TikTok or other social media platforms.
+    </p>
+
+    <p>Copyright &copy; 2026 Orbit Social Studio.</p>
+
+</footer>
+
+</body>
+</html>
